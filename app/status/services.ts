@@ -54,6 +54,13 @@ export const serviceRegistry: readonly ServiceDefinition[] = [
     monitorName: 'HobbsHelper',
   },
   {
+    id: 'specter',
+    name: 'Specter',
+    description: 'Discord role requests and webhook management.',
+    group: 'Bots',
+    monitorName: 'Specter',
+  },
+  {
     id: 'majestic-forms',
     name: 'MajesticForms',
     description: 'Form delivery and processing.',
